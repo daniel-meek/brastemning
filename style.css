@@ -232,3 +232,31 @@ body.party-time {
     0% { transform: rotate(-35deg); }
     100% { transform: rotate(35deg); }
 }
+
+/* --- Mobil versjon --- */
+@media (max-width: 768px) {
+    .top-banner {
+        padding: 10px 15px;
+    }
+
+    .stemningsrapport h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    #sur-kaffe-quote {
+        white-space: normal;
+        width: 90vw;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+
+    .quote-forfatter {
+        text-align: center;
+    }
+
+    #kaffekopp img {
+        max-height: 150px !important;
+    }
+}
