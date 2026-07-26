@@ -6,9 +6,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>brastemning.no</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="bilde/kaffe.svg"></head>
+    <link rel="icon" href="bilde/kaffe.svg">
+</head>
+
 <body>
-    <h1>Her er det bra stemning</h1>
+    <!-- Banner -->
+    <header class="top-banner">
+        <div class="banner-venstre">
+            <a href="/" class="hjem-lenke">
+                <img src="bilde/kaffe.svg" alt="Kaffeikon" class="banner-ikon">
+                <span class="banner-tittel">brastemning.no</span>
+            </a>
+        </div>
+        <div class="banner-hoyre">
+            <button id="meny-knapp" class="hamburger-ikon" aria-label="Meny">
+                <!-- SVG for tre streker -->
+                <svg viewBox="0 0 24 24" width="30" height="30">
+                    <path fill="currentColor" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                </svg>
+            </button>
+            <nav id="dropdown-meny" class="dropdown-skjult">
+                <ul>
+                    <li><a href="https://github.com/daniel-meek/brastemning.no" target="_blank" rel="noopener noreferrer">Kildekode</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Body -->
+    <div class="stemningsrapport">
+        <h1>Her er det bra stemning</h1>
+        <p id="sur-kaffe-quote">
+            "Det er bra stemning helt til noen brygger sur kaffe"<br>
+            <span class="quote-forfatter">- ukjent ansatt, 2026</span>
+        </p>
+    </div>
     
     <div id="kaffekopp">☕</div>
     
